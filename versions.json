@@ -5,9 +5,9 @@
     "hash": "sha256-tCzUSlAAXEuul3nOY3YFEzZyLaPeBnL7UmDZxHKgyyU="
   },
   "brave-beta": {
-    "version": "1.103.56",
-    "url": "https://github.com/brave/brave-browser/releases/download/v1.103.56/brave-browser-beta_1.103.56_amd64.deb",
-    "hash": "sha256-1cUH7dr6MPOozhtD460XDEIJg5XdZZI6iuHf6xH6uus="
+    "version": "1.103.57",
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.103.57/brave-browser-beta_1.103.57_amd64.deb",
+    "hash": "sha256-xj43mmMziFzpN1AjJSXLQpkXamtvyrpciSPDkZ0t3cE="
   },
   "brave-origin": {
     "version": "1.101.68",
@@ -15,8 +15,8 @@
     "hash": "sha256-qlt/Qy4VhN+QamFhoxRrMHM3zRCNCjZOHBr6KtAMhs8="
   },
   "brave-origin-beta": {
-    "version": "1.103.56",
-    "url": "https://github.com/brave/brave-browser/releases/download/v1.103.56/brave-origin-beta_1.103.56_amd64.deb",
-    "hash": "sha256-2A/tPJ5UnssfO8SI0bC+FNYeQNdcmlTTzOTO3nXE/Oc="
+    "version": "1.103.57",
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.103.57/brave-origin-beta_1.103.57_amd64.deb",
+    "hash": "sha256-/1vHrOSIAgs2E1XySfY8SRuPBPJpKq8TwNxs84RMG5Q="
   }
 }
